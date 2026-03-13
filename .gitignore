@@ -1,0 +1,11 @@
+bin/
+dist/
+coverage.out
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.env
